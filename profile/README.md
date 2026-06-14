@@ -52,7 +52,7 @@ One open degree framework — the **BA in Technology** — taught entirely in pu
 
 Every course is built to one standard: it ends in a made thing, and it ships day by day. Fork the repo, run it locally, and your work syncs back to your own GitHub.
 
-→ **[learn.sandiegotech.org](https://learn.sandiegotech.org)** · source in [`curriculum`](https://github.com/sandiegotech/curriculum)
+→ **[learn.sandiegotech.org](https://learn.sandiegotech.org)** · source in [`sdit`](https://github.com/sandiegotech/sdit)
 
 ## 🛠️ The Tools
 
@@ -80,7 +80,7 @@ Free, open-source software built for focus, privacy, and performance in the age 
 | Repository | Description |
 |------------|-------------|
 | [`website`](https://github.com/sandiegotech/website) | The public website — [sandiegotech.org](https://sandiegotech.org) |
-| [`curriculum`](https://github.com/sandiegotech/curriculum) | The open curriculum — [learn.sandiegotech.org](https://learn.sandiegotech.org) |
+| [`sdit`](https://github.com/sandiegotech/sdit) | The open curriculum — [learn.sandiegotech.org](https://learn.sandiegotech.org) |
 | [`Focus`](https://github.com/sandiegotech/Focus) · [`Gloss`](https://github.com/sandiegotech/Gloss) · [`Scope`](https://github.com/sandiegotech/Scope) · [`Shade`](https://github.com/sandiegotech/Shade) · [`Gallery`](https://github.com/sandiegotech/Gallery) | The SDIT Tools |
 
 ## Get involved
